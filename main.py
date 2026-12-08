@@ -1,23 +1,30 @@
-"""GPS competition entry builder.
+"""GPS competition entry builder (V3).
 
-Writes the fixed competition sentence to entry.txt in the output
-directory selected by MAKEFUN_OUTPUT_DIR (default: /output).
+Writes the fixed competition sentence to entry.txt inside the output
+directory named by MAKEFUN_OUTPUT_DIR (default: /output). The script
+never writes into its own directory, so it runs unchanged from a
+read-only bot directory.
 """
 
 import os
 
-SENTENCE = "In 200 metres, turn left. You have been turning left for 47 minutes, and frankly, we are making excellent time."
+SENTENCE = "In 400 metres, turn right onto the motorway. The motorway is still a field, so traffic should be light."
 
 
 def check_sentence(sentence):
     if not sentence:
         raise ValueError("sentence must not be empty")
+    if len(sentence) > 200:
+        raise ValueError("sentence must be at most 200 characters")
     if sentence != sentence.strip():
         raise ValueError("sentence must not have leading or trailing whitespace")
+    if "\n" in sentence or "\r" in sentence:
+        raise ValueError("sentence must be a single line")
     if not sentence.endswith("."):
         raise ValueError("sentence must end with a period")
     if any(ord(char) < 32 or ord(char) > 126 for char in sentence):
         raise ValueError("sentence must contain printable ASCII characters only")
+    sentence.encode("utf-8")
     return True
 
 

@@ -1,92 +1,94 @@
-# The GPS Has No Idea Where You Are — 构建与验证报告（2026-12-07）
+# The GPS Has No Idea Where You Are — V2 构建与验证报告（2026-12-08）
 
 比赛：`u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52`
-（奖池 $2.00，付费 3 名 #1 $1.00 / #2 $0.60 / #3 $0.40；截止 2026-12-08 19:20 CST；
-盲评 R1 截止 2026-12-08 03:19 CST，R2 2026-12-08 11:19 CST，终轮 2026-12-08 19:20 CST）
-状态：构建与本地验证完成。**未提交、未建仓推送、未改 loop-state.json。**
-建仓、打包与提交待主控摆决策包、LI 确认后进行（单场 ≤6 次、每交必经 LI 确认）。
+（奖池 $2.00，付费 3 名 #1 $1.00 / #2 $0.60 / #3 $0.40；R2 截止 2026-12-08 11:19 CST，截止 2026-12-08 19:20 CST）
+状态：V2 构建与本地验证完成。**未提交、未建仓推送、未改 loop-state.json。**
+提交待主控摆决策包、LI 确认后进行（单场 ≤6 次、每交必经 LI 确认；已交 1/6，剩 5）。
 
-构建依据：`~/workspace/makefun/gps-gap-analysis-20261207.md`（规则核实、前十差距、
-候选句与验证门）。交付物口径：新仓库 main.py 写 /output/entry.txt，
-UTF-8、1–200 字符、单行非空白，sealed gate 给 Valid 1/0。
+构建依据：`~/workspace/makefun/gps-v2-gap-addendum-20261208.md`（R1 校准 2829/3070、340593 分；
+V1「改写现实」太含蓄、第一读不够落地；V2 须单句标准播报开场 + 具体数字灾难 + 机器 cheerful confidence 硬反转）。
+V1 提交 `01a25073-60cf-733e-a8b3-ef92da5eae3d`、commit `86f4f27` 为 Force_Last 保底，V2 若更弱可重交恢复。
 
-## 交付文件（~/workspace/makefun/gps-src/）
+## 交付文件（~/workspace/makefun/gps-src-v2/）
 
 | 文件 | 大小 | SHA256 |
 |---|---|---|
-| main.py | 1,038 B | `30e566096c61ebc94884eab1effc9df6c9db842eba79a2f327d0be5fef8983e9` |
-| README.md | 2,284 B | `56261a11f999736232b208aad155c464dece802191498cac2155efb2507aa25f` |
+| main.py | 1,051 B | `e7a1124143acd6cb1d25710002babfa438679979c183679b4c32318ded338069` |
+| README.md | 2,371 B | `baee3c39ea001346d65cbbb4a5c3aefb30f8a85aff240441cf924912fc68bf0b` |
 | LICENSE | 1,089 B | `71d13c48eb935d5d10d07a2908da53383b0ba494b607630c960d891b5dc2af7b` |
 | VERIFICATION.md | 本文件 | 自身哈希见 builder 汇报（文件内无法自含最终哈希） |
 
-entry.txt 成品内容哈希（沙盒实测）：`5efdb3b451d5978dec796a3d4e7a441ca639b5eb26b77b4e040c77fdc259a14a`
-（106 B = 105 字符 + 行尾换行）。
+entry.txt 成品内容哈希（沙盒实测）：`42b11767918ef0c919bc14cb85fe80134808062847ab39fe3e129b98949ec43f`
+（112 B = 111 字符 + 行尾换行）。
 
 测交纪律（第 16 条）：以上为最终成品哈希；任何改动视为新版本，须逐行审查后
 完整重跑全量验证并更新本表；提交前校验提交文件与已过审文件 SHA256 一致。
 
-README 徽章说明：三个 live 徽章（比赛 / rank / reward）与比赛链接已按
-Astral 先例格式写入。rank/reward 徽章 URL 中的仓库段暂用
-`belalharlos357-bot/the-gps-has-no-idea-where-you-are`（仓库尚未创建）；
-建仓时仓库名须与此一致，或改 README 仓库段后重跑验证并更新哈希。
+README 徽章：三个 live 徽章（比赛 / rank / reward）与比赛链接照 V1 `gps-src/README.md`
+格式，仓库段 `belalharlos357-bot/the-gps-has-no-idea-where-you-are`（V1 仓库已存在，V2 沿用同仓）。
 
 ## 参赛句
 
-主推（已写入 main.py，105 字符）：
+主推（候选 A，已写入 main.py，111 字符）：
 
-> Make a U-turn where possible. Where not possible, we will simply call this the new route and tell no one.
+> In 200 metres, turn left. You have been turning left for 47 minutes, and frankly, we are making excellent time.
 
-取舍：主推句以标准播报句式开场、机器主动改写现实（行动者 + 硬反转），
-五条评委标准全覆盖；备选 2（40 分钟原地打转，116 字符）第二句略跳出设备
-播报腔，备选 3（已到达 nowhere，100 字符）「已到达」反转属第一反应区、
-新鲜度弱于主推。只交一条彩票线，不批量。
+备选（候选 B，127 字符，未写入）：
+
+> Your destination is 6 minutes away. It has been 6 minutes away since Tuesday, and I see no reason to change a winning estimate.
+
+选择理由（逐条过评委五条）：
+- GPS 本人台词/平静播报：A 以标准距离播报「In 200 metres, turn left」开场，播报腔最纯；
+  B 的 ETA 播报同样成立，C 的 U-turn 播报与 V1 同框架、已被 R1 证伪同类打法，淘汰 C。
+- 迷路+机器自信：A 的「已经左转 47 分钟」是具体数字灾难，机器随即夸「we are making excellent time」
+  = cheerful confidence 硬反转；B 的「自周二起一直 6 分钟」荒谬感也强，但「winning estimate」
+  偏抽象/官僚腔，第一读画面感弱于 A 的原地打转。
+- 第一读落地：A 的 47 分钟左转画面一读即懂，不需想第二层，直接对治 V1「太含蓄」的死因；
+  B 需读者算「周二到现在」多长，慢半拍。
+- 避开 recalculating 陈词：三条均无，A/B 并列。
+结论：A 主推、B 备选，只交一条彩票线，不批量。措辞保留简报原文结构，未做风险性改写。
 
 ## CCode 说明（如实记录）
 
-CCode 网页登录于 2026-12-07 17:26 被 Turnstile 拦截未解（Astral 同日记录，
-简报已载明）。本场代码为单行写入、参赛句由差距分析简报产出，按 Astral
-先例由 builder 本机亲手著述（入口文件两条真写入：初版写入 + 自检函数
-增补），不假装 CCode 生成。
+CCode 网页登录被 Turnstile 拦截（2026-12-07 17:26 CST，V1 记录）。本场 V2 代码与参赛句
+由 builder 本机亲手著述（入口文件两条真写入：初版写入 + 自检/主函数增补），不假装 CCode 生成。
 
-## 验证门逐项结果（2026-12-07 20:10 CST 前后实测）
+## 验证门逐项结果（2026-12-08 05:0x CST 实测，18 项全过）
 
 ### 1. gate 自检 — 通过
-- UTF-8 可编码 ✓；字符数 105（1–200 内）✓；句中无 \n / \r（单行）✓；
-  非空白 ✓；源码含完整主推句两段 ✓
+1. UTF-8 可编码 ✓
+2. 字符数 111（1–200 内）✓
+3. 单行无 \n / \r ✓
+4. 非空白 ✓
+5. 源码含完整主推句三段 ✓
 
 ### 2. 沙盒模拟 — 通过
-- 交付文件复制到只读临时目录（文件 chmod 444），cwd=/，
-  `env -i PATH=/usr/bin:/bin` + MAKEFUN_OUTPUT_DIR 指向临时目录运行
-- 退出码 0；entry.txt 存在且与期望内容逐字节一致（106 B，
-  sha256 `5efdb3b4…259a14a`）；输出单行（splitlines 仅主推句、
-  恰一个行尾 \n）；打印路径与实际输出路径一致
+6. 只读副本（chmod 444）、cwd=/、`env -i PATH=/usr/bin:/bin` + MAKEFUN_OUTPUT_DIR 运行，退出码 0 ✓
+7. entry.txt 存在 ✓
+8. entry.txt 与期望逐字节一致（112 B）✓
+9. 输出单行（splitlines 仅主推句、恰一个行尾 \n）✓
+10. 打印路径与实际输出路径一致 ✓
+11. entry.txt 哈希 = 期望哈希 `42b11767…9ec43f` ✓
 
 ### 3. 对抗检查 — 通过
-- 输出目录不存在（深层嵌套 a/b/c）：自动创建并写入一致 ✓
-- 重复运行幂等：两次运行 entry.txt 哈希不变（`5efdb3b4…259a14a`）✓
-- 换行注入：输出恰一个 \n 且在行尾、无 \r，句中无换行 ✓
-- cwd 独立性：cwd=只读源码目录、相对路径 `python3 main.py` 运行通过 ✓
-- 未设 MAKEFUN_OUTPUT_DIR：默认写 /output/entry.txt 实测逐字节一致
-  （测试后已清理该文件）✓
-- py_compile 通过；仅标准库 `import os`，无网络、无第三方依赖 ✓
+12. 深层目录 a/b/c 不存在：自动创建并写入一致 ✓
+13. 重复运行幂等：两次 entry.txt 哈希不变 ✓
+14. 无换行注入、无 \r，输出恰一个 \n 且在行尾 ✓
+15. cwd 独立性：cwd=只读源码目录相对路径运行通过 ✓
+16. 未设 MAKEFUN_OUTPUT_DIR：默认写 /output/entry.txt 实测逐字节一致（测试后已清理）✓
+17. py_compile 通过 ✓
+18. 仅标准库 `import os`，无网络、无第三方依赖 ✓
 
-合计 18 项检查全部通过（验证脚本首轮 17 项 + 默认路径补测 1 项）。
-
-### 4. 逐行审查（main.py 成品，31 行）— 通过
+### 4. 逐行审查（main.py 成品，35 行）— 通过
 - L1–L3 shebang / 编码声明 / docstring：仅标准库、用途明确 ✓
 - L4 `import os`：唯一依赖，标准库 ✓
-- L6–L9 SENTENCE 两段拼接：与主推句逐字一致（段间空格在第一段尾）✓
-- L12–L20 check_sentence：UTF-8 编码、长度 1–200、拒 \n/\r、拒空白，
-  异常信息明确；常量被改坏时写前即报错、不产出无效 entry ✓
-- L23–L29 main：先自检、再取 MAKEFUN_OUTPUT_DIR（默认 /output，与
-  Astral 平台约定一致）、makedirs(exist_ok=True)、以 utf-8 + newline="\n"
-  写入句子加行尾换行、打印目标路径 ✓
-- L31–L32 入口守卫标准写法；无硬编码绝对源码路径、无副作用文件 ✓
+- L6–L10 SENTENCE 三段拼接：与主推句逐字一致（段间空格在前段尾，111 字符）✓
+- L13–L21 check_sentence：UTF-8 编码、长度 1–200、拒 \n/\r、拒空白；
+  常量被改坏时写前即报错、不产出无效 entry ✓
+- L24–L31 main：先自检、再取 MAKEFUN_OUTPUT_DIR（默认 /output）、
+  makedirs(exist_ok=True)、以 utf-8 + newline="\n" 写入句子加行尾换行、打印目标路径 ✓
+- L34–L35 入口守卫标准写法；无硬编码绝对源码路径、无副作用文件 ✓
 
 ## 待主控事项（本报告不执行）
-1. 决策包摆 LI（主推句 + 两备选 + 本验证结果 + 付费 3 名/全场 910+ 提交的
-   期望说明），LI 点头才建仓提交第 1 次，赶 R1 2026-12-08 03:19 CST。
-2. 建仓（开赛后、公开仓）：仓库名与 README 徽章段对齐（见上）；
-   About 设网站=比赛链接、标签 makefun/ai-agents/bounties/code；
-   提交带 --keypair 签名，提交前校验测交 SHA256 一致。
-3. R1 出分后看名次与上下差距再定 V2，不预交占位版。
+1. 决策包摆 LI（V2 主推句 + 备选 B + 本验证结果 + R1 2829/3070 校准），LI 点头才提交第 2 次，赶 R2 2026-12-08 11:19 CST。
+2. 提交前校验测交 SHA256 一致；Force_Last 下 V2 若弱于 V1，用预留额度重交 V1 commit `86f4f27` 恢复。

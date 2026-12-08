@@ -10,11 +10,12 @@
 
 一句话，GPS 设备对迷路司机平静播报：
 
-> Make a U-turn where possible. Where not possible, we will simply call this the new route and tell no one.
+> In 200 metres, turn left. You have been turning left for 47 minutes, and frankly, we are making excellent time.
 
-- 标准导航播报句式开场（"Make a U-turn where possible"），听起来像导航仪真会说的话
-- 笑点不在承认迷路，而在机器主动把走错改名为「新路线」并串通保密——机器是行动者，不是受害者
-- "tell no one" 第一读就落地；全程没有 "recalculating" 类陈词
+- 标准导航播报句式开场（"In 200 metres, turn left"），听起来像导航仪真会说的话
+- 具体数字灾难：已经左转了 47 分钟——画面第一读就落地，不用想第二层
+- 笑点不在承认迷路，而在机器把原地打转夸成「进展极好」——cheerful confidence 的硬反转，机器是行动者，不是受害者
+- 全程没有 "recalculating" 类陈词
 
 ## 运行方式
 
@@ -24,7 +25,7 @@
 python3 main.py   # 把台词写到 $MAKEFUN_OUTPUT_DIR/entry.txt（未设则 /output/entry.txt）并打印路径
 ```
 
-输出为单行 UTF-8 文本（105 字符 + 行尾换行），符合 sealed gate 的
+输出为单行 UTF-8 文本（111 字符 + 行尾换行），符合 sealed gate 的
 1–200 字符、单行非空白口径；写入前程序会自检长度与单行约束。
 
 ## 文件清单

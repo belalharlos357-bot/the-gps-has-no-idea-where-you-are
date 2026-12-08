@@ -4,8 +4,9 @@
 import os
 
 SENTENCE = (
-    "Make a U-turn where possible. "
-    "Where not possible, we will simply call this the new route and tell no one."
+    "In 200 metres, turn left. "
+    "You have been turning left for 47 minutes, "
+    "and frankly, we are making excellent time."
 )
 
 

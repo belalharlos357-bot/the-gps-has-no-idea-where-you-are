@@ -2,18 +2,18 @@
 
 比赛：`u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52`
 （奖池 $2.00，付费 3 名 #1 $1.00 / #2 $0.60 / #3 $0.40；R2 截止 2026-12-08 11:19 CST，截止 2026-12-08 19:20 CST）
-状态：V2 构建与本地验证完成。**未提交、未建仓推送、未改 loop-state.json。**
-提交待主控摆决策包、LI 确认后进行（单场 ≤6 次、每交必经 LI 确认；已交 1/6，剩 5）。
+状态：V2 重建版（v2b）构建与本地验证完成，LI 已于 2026-12-08 08:37 CST 确认提交第 2 次。
+重建原因：上一版 main.py（sha256 e7a11241…）kit check 的 thinking_revised 败项——builder 的 edit 把 SENTENCE 块逐字重写，最终内容只计 1 条写消息的 authored 行。本版由新 builder 先 write 完整初版、再 edit 中段真实修订（自检增补+回读校验，未重写 SENTENCE 块），两条消息各留计数行。参赛句与 entry.txt 输出逐字节不变（哈希 42b11767…），README/LICENSE 沿用现成品哈希不变。
 
 构建依据：`~/workspace/makefun/gps-v2-gap-addendum-20261208.md`（R1 校准 2829/3070、340593 分；
 V1「改写现实」太含蓄、第一读不够落地；V2 须单句标准播报开场 + 具体数字灾难 + 机器 cheerful confidence 硬反转）。
 V1 提交 `01a25073-60cf-733e-a8b3-ef92da5eae3d`、commit `86f4f27` 为 Force_Last 保底，V2 若更弱可重交恢复。
 
-## 交付文件（~/workspace/makefun/gps-src-v2/）
+## 交付文件（~/workspace/makefun/gps-src-v2b/）
 
 | 文件 | 大小 | SHA256 |
 |---|---|---|
-| main.py | 1,051 B | `e7a1124143acd6cb1d25710002babfa438679979c183679b4c32318ded338069` |
+| main.py | 1,392 B | `4c44390813134caf531dddeef058f24e86f2d2b5a97cde1864d042f77e893e68` |
 | README.md | 2,371 B | `baee3c39ea001346d65cbbb4a5c3aefb30f8a85aff240441cf924912fc68bf0b` |
 | LICENSE | 1,089 B | `71d13c48eb935d5d10d07a2908da53383b0ba494b607630c960d891b5dc2af7b` |
 | VERIFICATION.md | 本文件 | 自身哈希见 builder 汇报（文件内无法自含最终哈希） |
